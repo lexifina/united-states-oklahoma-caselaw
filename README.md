@@ -50,10 +50,10 @@ Here 48,710 decisions are before 1970, so 5,511 of their commits are dated 1970-
 47 files here are the same decision as another file here, and are now listed in `decision-relations.tsv` as `same-decision-as` the file kept: one decision printed in two reporters (an official and a regional reporter, such as 604 Pa. 242 and 985 A.2d 955), each a CAP case with its own CAP id (44), or two CAP records of one case under one citation (3). Both files are kept; the kept file is the one other rows already keep, else the official reporter's, else the earlier added; decision-index.tsv now gives the other file's citations, docket and CAP id to the kept file. A pair is matched by the same day decided, a citation, docket or name in common, and the same opinion text (head matter left out): similarity of at least 0.8 over the first 4,000 characters, or one text inside the other; orders shorter than 300 characters only with the same docket on both, and never where both give dockets with no number in common.
 
 ## Rulings added on 2 January 2027
-1,219 rulings since 2000 that CAP does not hold, up to 2026-12-22: 217 of the Oklahoma Court of Criminal Appeals, 1,002 of the Oklahoma Supreme Court. Each is one file and one commit, dated the day decided, after the
-earlier history. The repository now holds 62,497 decisions.
+1,225 rulings since 2000 that CAP does not hold, up to 2026-12-22: 219 of the Oklahoma Court of Criminal Appeals, 1,006 of the Oklahoma Supreme Court. Each is one file and one commit, dated the day decided, after the
+earlier history. The repository now holds 62,503 decisions.
 
-- 1,144 from CourtListener bulk data of 31 December 2026 (Free Law Project), free of known copyright restrictions
+- 1,150 from CourtListener bulk data of 31 December 2026 (Free Law Project), free of known copyright restrictions
 - 75 from US-LegalKit, Hugging Face, https://huggingface.co/datasets/HFforLegal/case-law (CC BY 4.0)
 
 - `source` and `source_url` in the front matter say where each text comes from. The texts are unchanged, apart from line ends.
